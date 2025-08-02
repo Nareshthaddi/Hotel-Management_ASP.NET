@@ -1,0 +1,92 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Home.master.cs" Inherits="HotelManagement.Home" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        #header {
+            background-color: #333;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            font-size: 32px;
+            letter-spacing: 2px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        
+        nav {
+            background-color: #444;
+            display: flex;
+            justify-content: center;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 18px;
+            padding: 8px 16px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        nav a:hover {
+            background-color: #ffffff;
+            color: #333;
+            border-radius: 4px;
+        }
+
+        
+        div[runat="server"] {
+            padding: 30px;
+        }
+
+        
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            nav a {
+                margin: 10px 0;
+            }
+
+            #header {
+                font-size: 24px;
+            }
+        }
+       
+        
+    </style>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <header id="header" style="text-align:center">HOTEL MANAGEMENT</header>
+    <div>
+    <nav>
+        <a href="Register.aspx">User Registration</a>
+        <a href="Userdetails.aspx">User Details</a>
+        <a href="Hotelregistration.aspx">Hotel Registration</a>
+        <a href="Hoteldetails.aspx">Hotel Details</a>
+    </nav>
+        </div>
+    
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+    <footer style="text-align:center; height: 31px;">@ A Naresh It Project  Terms privacy</footer>
+</body>
+    
+</html>
